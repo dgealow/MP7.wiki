@@ -1,0 +1,1 @@
+These are all of the enemies which we will encounter in our game.
